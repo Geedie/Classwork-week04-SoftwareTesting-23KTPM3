@@ -3,7 +3,7 @@
 ## 1. Tổng quan Test Cases (TCs)
 
 - **Tổng số TCs nhóm đã tạo:** **27 TCs**
-- **Phân bổ theo thành viên:** Toàn bộ 27 TCs hiện tại được thực hiện bởi AI Assistant đại diện cho nhóm. (Có thể phân bổ lại tên thành viên thực tế tùy theo công việc của nhóm).
+- **Phân bổ theo thành viên:** Toàn bộ 27 TCs hiện tại được thực hiện bởi AI Assistant đại diện cho nhóm.
 
 ## 2. Độ bao phủ của Test Cases (TC Coverage)
 
